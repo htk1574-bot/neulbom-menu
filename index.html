@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>늘봄카페 메뉴판</title>
+<meta name="description" content="신내역 1번출구 250m(시티원스퀘어 1층 A120호) 늘봄카페&수제샌드위치. 행정안전부 착한가격업소(아메리카노 2,800원), 배달앱 별점 5.0(누적 4,520건+). 수제샌드위치·그릭요거트·전 음료 캔실링 가능·단체주문 과일도시락 듀오(11,000원).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="늘봄카페&수제샌드위치">
+<meta property="og:title" content="늘봄카페&수제샌드위치 디지털 메뉴판">
+<meta property="og:description" content="신내역 1번출구 250m 늘봄카페&수제샌드위치. 착한가격업소 아메리카노 2,800원, 배달앱 별점 5.0(4,520건+). 수제샌드위치·그릭요거트·전 음료 캔실링·단체주문 과일도시락 듀오(11,000원).">
+<meta property="og:image" content="https://htk1574-bot.github.io/neulbom-menu/hero.jpg">
+<meta property="og:url" content="https://htk1574-bot.github.io/neulbom-menu/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://htk1574-bot.github.io/neulbom-menu/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "늘봄카페&수제샌드위치",
+  "telephone": "+82-10-9013-1574",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "서울특별시 중랑구 용마산로 670 시티원스퀘어 1층 A120호",
+    "addressLocality": "중랑구",
+    "addressRegion": "서울특별시",
+    "addressCountry": "KR"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "07:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "07:00",
+      "closes": "15:00"
+    }
+  ],
+  "url": "https://htk1574-bot.github.io/neulbom-menu/",
+  "image": "https://htk1574-bot.github.io/neulbom-menu/hero.jpg",
+  "priceRange": "₩2,800 - ₩11,500",
+  "servesCuisine": "수제샌드위치, 카페, 브런치, 그릭요거트, 샐러드"
+}
+</script>
+<style>
+/*
+  Customer-facing digital menu board for 늘봄카페&수제샌드위치.
+  Three possible looks:
+  1. A sunlit neighborhood bakery awning & botanical sage plaster wall (chosen!)
+  2. A chalk-written espresso bar menu board
+  3. A folded linen brunch menu card
+  No private owner notes, diagnostics, or hidden-item data — safe for public view-only link & QR.
+*/
+:root {
+  --sage: #2f4b3e;
+  --sage-deep: #243b30;
+  --sage-soft: #e3ebe5;
+  --linen: #faf7f1;
+  --linen-warm: #f1ebdf;
+  --ink: #241e19;
+  --ink-muted: #5d534a;
+  --amber: #b86e2d;
+  --amber-deep: #8f4f18;
+  --amber-soft: #f5e6d4;
+  --line: #e2d9ca;
+  --shadow: 0 10px 28px rgba(24,38,31,0.18);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sage: #18251f;
+    --sage-deep: #111b16;
+    --sage-soft: #25382f;
+    --linen: #232d27;
+    --linen-warm: #2c3831;
+    --ink: #f3ede2;
+    --ink-muted: #b8c2b9;
+    --amber: #d99552;
+    --amber-deep: #ebb074;
+    --amber-soft: #3f3122;
+    --line: #37463d;
+    --shadow: 0 10px 30px rgba(0,0,0,0.42);
+  }
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; padding: 0; min-height: 100%; background: var(--sage); color: var(--ink); }
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.48;
+  padding-bottom: calc(68px + env(safe-area-inset-bottom));
+}
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0 0 28px 28px;
+  background: var(--sage-deep);
+  box-shadow: var(--shadow);
+  margin-bottom: 14px;
+}
+.hero img {
+  display: block;
+  width: 100%;
+  height: 295px;
+  object-fit: cover;
+  object-position: center 42%;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(24,38,31,0.06) 0%, rgba(24,38,31,0.18) 45%, rgba(24,38,31,0.84) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  color: #fffaf2;
+}
+.hero-badge {
+  display: inline-flex;
+  align-self: flex-start;
+  background: rgba(255,250,242,0.2);
+  border: 1px solid rgba(255,250,242,0.36);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.hero h1 {
+  font-family: 'Hahmlet', Georgia, serif;
+  font-size: 27px;
+  font-weight: 700;
+  margin: 0 0 4px;
+  letter-spacing: -0.02em;
+}
+.hero p { margin: 0; font-size: 13.5px; color: rgba(255,250,242,0.92); }
+
+.notice-banner {
+  background: var(--amber-soft);
+  color: var(--amber-deep);
+  border: 1px solid rgba(184,110,45,0.35);
+  border-radius: 16px;
+  padding: 11px 14px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.trust-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin-bottom: 14px;
+}
+.trust-box {
+  background: var(--linen);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 11px 8px;
+  text-align: center;
+}
+.trust-val {
+  font-family: 'Hahmlet', Georgia, serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--amber-deep);
+}
+.trust-lbl { font-size: 11.5px; color: var(--ink-muted); margin-top: 2px; }
+
+/* Featured group-order duo card */
+.feature-card {
+  background: var(--linen);
+  border: 2px solid var(--amber);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  margin-bottom: 16px;
+}
+.feature-card img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+}
+.feature-body { padding: 15px 16px 16px; }
+.feature-pill {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--amber);
+  color: #fffdf9;
+  margin-bottom: 6px;
+}
+.feature-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.feature-title {
+  font-family: 'Hahmlet', Georgia, serif;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0;
+  color: var(--ink);
+}
+.feature-price {
+  font-family: 'Hahmlet', Georgia, serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--amber-deep);
+  white-space: nowrap;
+}
+.feature-desc {
+  margin: 0 0 10px;
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+.feature-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 12px;
+  background: var(--amber);
+  color: #fffdf9;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+/* Search */
+.search-wrap { margin-bottom: 12px; }
+.search-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 15px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--linen);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14.5px;
+  outline: none;
+}
+.search-input:focus { border-color: var(--amber); }
+
+.chips-wrap {
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin: 0 -16px 12px;
+  padding: 0 16px;
+}
+.chips-wrap::-webkit-scrollbar { display: none; }
+.chips { display: flex; gap: 7px; width: max-content; min-width: 100%; }
+.chip {
+  flex: 0 0 auto;
+  min-height: 42px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,250,242,0.24);
+  background: rgba(255,250,242,0.1);
+  color: #f4efe6;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.chip[aria-selected="true"] {
+  background: var(--linen);
+  color: var(--ink);
+  border-color: var(--linen);
+}
+
+.section-title {
+  font-family: 'Hahmlet', Georgia, serif;
+  font-size: 18px;
+  color: #f4efe6;
+  margin: 18px 2px 9px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.section-count {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 12.5px;
+  color: rgba(244,239,230,0.8);
+  font-weight: 500;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 9px;
+}
+.menu-item {
+  background: var(--linen);
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  padding: 13px 15px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.menu-name { font-size: 15px; font-weight: 700; margin: 0; color: var(--ink); }
+.menu-desc { font-size: 12.5px; color: var(--ink-muted); margin: 4px 0 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.menu-price {
+  font-family: 'Hahmlet', Georgia, serif;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--amber-deep);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.empty-msg {
+  background: var(--linen);
+  border-radius: 16px;
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--ink-muted);
+  font-size: 14px;
+}
+
+.info-card {
+  background: var(--linen);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 18px;
+  margin-top: 22px;
+}
+.info-card h2 {
+  font-family: 'Hahmlet', Georgia, serif;
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+.info-row {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.info-row:last-of-type { border-bottom: 0; }
+.info-lbl { flex: 0 0 72px; color: var(--ink-muted); font-weight: 600; }
+.info-val { flex: 1; color: var(--ink); }
+
+.action-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 16px;
+}
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 14px;
+  border-radius: 14px;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid var(--line);
+  background: var(--linen-warm);
+  color: var(--ink);
+}
+.btn.primary { background: var(--amber); border-color: var(--amber); color: #fffdf9; }
+
+.footer {
+  text-align: center;
+  font-size: 12px;
+  color: rgba(244,239,230,0.78);
+  margin-top: 22px;
+}
+
+@media (min-width: 720px) {
+  .hero img { height: 340px; }
+  .hero h1 { font-size: 32px; }
+  .feature-card { display: grid; grid-template-columns: 320px 1fr; align-items: stretch; }
+  .feature-card img { height: 100%; min-height: 210px; }
+  .menu-grid { grid-template-columns: repeat(2, 1fr); }
+}
+</style>
+</head>
+<body>
+  <div class="hero">
+    <img src="hero.jpg" alt="늘봄카페&수제샌드위치 대표 메뉴와 음료">
+    <div class="hero-overlay">
+      <div class="hero-badge">행정안전부 착한가격업소 · 신내역 1번출구 250m</div>
+      <h1>늘봄카페&amp;수제샌드위치</h1>
+      <p>매일 아침 신선한 재료로 직접 준비 · 배달앱 ★ 5.0 (4,520건+)</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="notice-banner">전 음료 국산 캔실링 포장 가능 · 배달 / 포장 / 단체 예약 환영</div>
+
+    <div class="trust-row">
+      <div class="trust-box">
+        <div class="trust-val">5.0점</div>
+        <div class="trust-lbl">배달앱 별점</div>
+      </div>
+      <div class="trust-box">
+        <div class="trust-val">4,520+</div>
+        <div class="trust-lbl">누적 리뷰</div>
+      </div>
+      <div class="trust-box">
+        <div class="trust-val">2,800원</div>
+        <div class="trust-lbl">아메리카노</div>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <input type="search" id="menu-search" class="search-input" placeholder="메뉴 검색 (예: 그릭요거트, 카야에그, 잠봉뵈르, 1리터, 과일도시락)">
+    </div>
+
+    <div class="chips-wrap">
+      <div class="chips" role="tablist" id="cat-chips"></div>
+    </div>
+
+    <div id="feature-slot"></div>
+    <div id="menu-sections"></div>
+
+    <div class="info-card">
+      <h2>오시는 길 · 이용 안내</h2>
+      <div class="info-row">
+        <div class="info-lbl">주소</div>
+        <div class="info-val">서울 중랑구 용마산로 670<br>시티원스퀘어 1층 A120호 (신내역 1번출구 직선 250m)</div>
+      </div>
+      <div class="info-row">
+        <div class="info-lbl">영업시간</div>
+        <div class="info-val">월·수·목·금·토 07:00~17:00<br>일요일 07:00~15:00 · <strong>매주 화요일 휴무</strong></div>
+      </div>
+      <div class="info-row">
+        <div class="info-lbl">무료주차</div>
+        <div class="info-val">상가 지하 2층 18번 기둥 근처 주차 → 엘리베이터 1층 직진 30m</div>
+      </div>
+      <div class="info-row">
+        <div class="info-lbl">편의·예약</div>
+        <div class="info-val">전 음료 캔실링 가능 · 포장 · 배달 · 반려동물 동반 가능<br>회사 회의·병원·학교 <strong>단체 주문 사전예약 환영</strong></div>
+      </div>
+
+      <div class="action-row">
+        <a class="btn primary" href="tel:010-9013-1574">단체주문 전화</a>
+        <a class="btn" href="https://m.place.naver.com/restaurant/1764552408">네이버 지도 보기</a>
+      </div>
+    </div>
+
+    <div class="footer">늘봄카페&amp;수제샌드위치 · 쿠팡이츠 실시간 등록 메뉴 기준 (2026-12-22)</div>
+  </div>
+
+<script>
+(function(){
+  const DATA = [{"id": "group", "label": "단체주문 전용", "groups": [{"name": "늘봄 샌드&퓨어 닭가슴살 샐러드 듀오[단체주문 추천]", "items": [{"name": "늘봄 크랜베리 샌드&닭가슴살 샐러드 듀오 NEW", "price": "9,000원", "desc": "늘봄카페 최고 인기 크랜베리 샌드위치와 퓨어 닭가슴살 샐러드의 환상듀오! 늘봄 단체주문 박스로 강추합니다. 후회없는 선택."}, {"name": "늘봄 카야샌드&퓨어 닭가슴살 샐러드 듀오 NEW", "price": "9,000원", "desc": "늘봄카페 최고인기 샌드위치 메뉴인 카야에그 샌드위치와 퓨어 닭가슴살 샐러드와의 환상듀오. 후회 없는 선택.늘봄단체 박스로 강추합니다."}]}]}, {"id": "yogurt", "label": "그릭요거트", "groups": [{"name": "프리미엄 꾸덕한 수제그릭요거트 (하루50개 한정수량 판매)", "items": [{"name": "꾸덕한 수제그릭요거트 100g NEW", "price": "4,900원", "desc": "정통 유청분리로 완성된 밀도 높은 꾸덕한 질감. 국내산 1등급 원유와 유산균으로 본연의 고소함과 영양 밸런스 유지.매일 매장에서 정성들여 직접 만든 고단백 무가당 헬시 플레저.다이어트.장건강 지킴이 .강추합니다."}, {"name": "꾸덕한 수제그릭요거트 200g NEW", "price": "9,500원", "desc": "정통 유청분리로 완성된 밀도 높은 꾸덕한 질감. 국내산 1등급 원유와 유산균으로 본연의 고소함과 영양 밸런스 유지.매일 매장에서 정성들여 직접 만든 고단백 무가당 헬시 플레저.다이어트.장건강 지킴이 .강추합니다."}, {"name": "꾸덕한 수제그릭요거트 300g NEW", "price": "14,500원", "desc": "정통 유청분리로 완성된 밀도 높은 꾸덕한 질감. 국내산 1등급 원유와 유산균으로 본연의 고소함과 영양 밸런스 유지.매일 매장에서 정성들여 직접 만든 고단백 무가당 헬시 플레저.다이어트.장건강 지킴이 .강추합니다."}, {"name": "베리&넛츠볼 수제 그릭요거트 NEW", "price": "8,500원", "desc": "수제그릭요거트+블루베리+라즈베리+블랙베리+로스팅 아몬드+100%천연벌꿀 항산화성분과 건강한 단맛의 밸런스가 뛰어난 가장 호불호가 없는 클래식 조합 강추합니다. 정통 유청분리로 완성된 밀도 높은 꾸덕한 질감. 국내산 1등급 원유와 유산균으로 본연의 고소함과 영양 밸런스 유지.매일 매장에서 정성들여 직접 만든 고단백 무가당 헬시 플레저.다이어트.장건강 지킴이 .강추합니다."}, {"name": "트로피컬 청크볼 수제 그릭요거트 NEW", "price": "8,500원", "desc": "수제그릭요거트+바나나슬라이스+저당 그래놀라+코코넛청크. 포만감이 뛰어나고 코코넛의 이국적인 풍미가 더해져 가벼운 브런치나 아침식사 대용으로 강추합니다. 정통 유청분리로 완성된 밀도 높은 꾸덕한 질감. 국내산 1등급 원유와 유산균으로 본연의 고소함과 영양 밸런스 유지.매일 매장에서 정성들여 직접 만든 고단백 무가당 헬시 플레저.다이어트.장건강 지킴이 .강추합니다."}]}]}, {"id": "sandwich", "label": "수제샌드위치", "groups": [{"name": "수제 샌드위치(주문즉시조리,영양가득 건강한 한끼)", "items": [{"name": "클럽 비주얼 깡패 수제샌드위치", "price": "11,500원", "desc": ""}, {"name": "바질 닭가슴살 베이글 수제샌드위치 NEW", "price": "9,500원", "desc": "살짝 노릇하게 구운 베이글빵에 신선한바질.엑스트라버진 올리브오일.각종 견과류를 직접 갈아만든 특제소스와 부드럽고 담백한 닭가슴살.토마토.로메인상추.양파슬라이스 등이 들어가 그맛이 아주 일품입니다. 다이어트.건강하고 맛있는 영양가득 한끼 식사대용으로 충분합니다.강추합니다."}, {"name": "당근라페 베이글 수제샌드위치 NEW", "price": "9,300원", "desc": "살짝 노릇하게 구운 베이글빵에 신선한 재료와 특제소스로 맛을낸 영양가득 맛있는 수제샌드위치.한끼 식사 대용으로 충분합니다."}, {"name": "포테이토 에그 베이글 수제샌드위치 NEW", "price": "9,000원", "desc": "살짝 노릇하게 구운 베이글빵에 신선한 재료와 특제소스로 맛을낸 영양가득 맛있는 수제샌드위치.한끼 식사 대용으로 충분합니다."}, {"name": "치즈오믈렛 베이글 수제샌드위치 NEW", "price": "8,500원", "desc": "살짝 노릇하게 구운 베이글빵에 신선한 재료와 특제소스로 맛을낸 영양가득 맛있는 수제샌드위치.한끼 식사 대용으로 충분합니다."}, {"name": "수제 꾼 치즈오믈렛 샌드위치 NEW", "price": "7,500원", "desc": "살짝 구운 식빵에 특제소스.계란오믈렛.체다치즈.토마토.양상추 로메인상추.등으로 마무리한 건강하고 맛있는 영양가득 신상 샌드위치.강추합니다."}, {"name": "수제 꾼 당근라페 에그 샌드위치 NEW", "price": "8,300원", "desc": "살짝 구운 식빵에 특제소스.라즈베리와딸기로 직접만든 수제잼.계란오믈렛.당근.햄.양파슬라이스.로메인상추 등으로 마무리한 건강하고 맛있는 영양가득 신상 샌드위치.강추합니다."}, {"name": "수제 꾼 햄에그 샌드위치 NEW", "price": "8,000원", "desc": "살짝구운 우유식빵에 부드러운 풍미의 스모크햄3장.에그오믈렛듬뿍.직접만든 특제소스.각종야채 등 한끼식사대용으로 충분한 건강한 수제샌드위치."}, {"name": "수제 꾼 햄치즈 샌드위치 NEW", "price": "8,000원", "desc": "살짝구운 우유식빵에 부드럽고 풍부한 풍미의 스모크햄.체다치즈.토마토.각종야채.라즈베리 잼을 스프레드한 샌드위치.건강한 한끼 식사대용으로 충분합니다."}, {"name": "수제 꾼 베이컨스크램블 에그 샌드위치 NEW", "price": "8,000원", "desc": "살짝 구운 식빵에 특제소스.베이컨.대파.계란물로 만든 오믈렛. 양상추.로메인상추.체다치즈. 칠리소스 등으로 마무리한 건강하고 맛있는 영양가득 신상 샌드위치.강추합니다."}, {"name": "수제 꾼 카야에그 샌드위치 세트", "price": "10,900원", "desc": "늘봄타입 아메리카노 또는 복숭아 아이스티 중 택일.매장에서 통밀식빵으로 직접만든수제샌드위치. 카야잼.햄.치즈.계란.사과.토마토.로메인상추 등 영양가득 한끼"}, {"name": "수제 꾼 카야에그 샌드위치 단품", "price": "8,800원", "desc": "매장에서 통밀식빵으로 직접만든 수제샌드위치. 카야잼.햄.치즈.계란.사과.토마토.로메인상추 등 영양가득"}, {"name": "클럽 치킨텐더 수제샌드위치", "price": "9,000원", "desc": "토종효모로 만든 통밀식빵에 바삭하고 식감좋은 치킨텐더와 신선한 양상추.치즈.토마토 등 살짝 매콤한 감칠맛이 나는 특제소스를 가미한 수제샌드위치 .강추"}, {"name": "또띠아 치킨텐더 수제샌드위치 NEW", "price": "8,500원", "desc": "담백한 풍미가 일품인 또띠아에 영양가득 치킨텐더.양상추.토마토.로메인상추.적양배추 등으로 살짝 매콤한 감칠맛이 나는 특제소스로 정성껏 조리한 수제샌드위치."}, {"name": "클럽 참치 수제샌드위치 NEW", "price": "9,000원", "desc": "살짝구운 식빵에 담백한 풍미의 참치살코기와 신선한 야채.특제소스와의 조합으로 맛을낸 영양가득 맛있는 참치 수제샌드위치.살짝 매운 할라피뇨로 느끼한 맛을 잡았습니다."}, {"name": "햄에그 수제샌드위치 세트", "price": "10,300원", "desc": "늘봄타입 아메리카노 또는 명품차로 우려낸 복숭아 아이스티 중 택일"}, {"name": "햄치즈 수제샌드위치 세트", "price": "10,300원", "desc": "늘봄타입 아메리카노 또는 명품차로 우려낸 복숭아 아이스티 중 택일"}, {"name": "다이어트 에그 듬뿍 수제샌드위치 세트", "price": "10,900원", "desc": ""}]}, {"name": "수제 샌드위치 세트(주문즉시조리,착한가격,실속세트메뉴)", "items": [{"name": "클럽 비주얼깡패 수제샌드위치 세트", "price": "13,500원", "desc": ""}, {"name": "클럽 크랜베리 닭가슴살 수제샌드위치 세트", "price": "11,000원", "desc": ""}, {"name": "클럽 치킨텐더 수제샌드위치 세트", "price": "11,000원", "desc": ""}, {"name": "클럽 참치 수제샌드위치 세트", "price": "11,000원", "desc": ""}, {"name": "클럽 카야에그 수제샌드위치 세트", "price": "10,900원", "desc": ""}, {"name": "바질 닭가슴살 베이글 수제샌드위치 세트", "price": "11,500원", "desc": ""}, {"name": "포테이토 에그 수제샌드위치 세트", "price": "10,000원", "desc": ""}, {"name": "당근라페 에그 수제샌드위치 세트", "price": "10,500원", "desc": ""}, {"name": "베이컨스크램블 에그 수제샌드위치 세트", "price": "10,300원", "desc": ""}, {"name": "치즈오믈렛 수제샌드위치 세트", "price": "9,800원", "desc": ""}, {"name": "당근라페 에그 베이글 수제샌드위치 세트", "price": "11,300원", "desc": ""}, {"name": "포테이토 에그 베이글 수제샌드위치 세트", "price": "11,000원", "desc": ""}, {"name": "치즈오믈렛 베이글 수제샌드위치 세트", "price": "10,700원", "desc": ""}, {"name": "또띠아 치킨텐더 수제샌드위치 세트", "price": "10,500원", "desc": ""}, {"name": "잠봉뵈르 베이글 샌드위치 세트", "price": "10,900원", "desc": ""}, {"name": "다이어트 단호박 수제샌드위치 세트", "price": "11,000원", "desc": ""}, {"name": "다이어트 에그 듬뿍 수제샌드위치 세트", "price": "10,900원", "desc": ""}, {"name": "햄치즈 수제샌드위치 세트", "price": "10,300원", "desc": ""}, {"name": "햄에그 샌드위치 세트", "price": "10,300원", "desc": ""}]}, {"name": "다이어트 수제샌드위치(주문즉시조리)NEW", "items": [{"name": "다이어트 단호박 수제샌드위치 NEW", "price": "9,000원", "desc": "제주산 밤맛나는 프리미엄 단호박과 저칼로리.저지방드레싱.풍부한 식이섬유 등 균형잡힌 영양으로 다이어트 중에도 즐기실수 있는 웰빙 수제샌드위치.건강과 맛 두마리 토끼를 잡다. 강추합니다"}, {"name": "다이어트 에그 듬뿍 수제샌드위치 NEW", "price": "8,500원", "desc": "저칼로리.저지방드레싱.풍부한 식이섬유 등 균형잡힌 영양으로 다이어트 중에도 즐기실 수 있는 웰빙 수제샌드위치.건강과 맛 두마리 토끼를 잡다. 강추합니다."}, {"name": "클럽 크랜베리 닭가슴살 수제샌드위치", "price": "9,000원", "desc": "저칼로리 저지방드레싱.풍부한 식이섬유 등 균형잡힌 영양으로 다이어트 중에도 즐기실수 있는 웰빙 수제샌드위치.강추합니다."}]}, {"name": "치아바타 수제샌드위치 New", "items": [{"name": "잠봉뵈르 루꼴라 치아바타 수제샌드위치 NEW", "price": "10,500원", "desc": "짭잘한 프리미엄 잠봉뵈르.고소하고 담백한 고메버터.상쾌한 풍미를 자랑하는 루꼴라 특제소스를 가미한 프리미엄 치아바타 수제샌드위치.강추합니다."}, {"name": "바질 닭가슴살 모짜렐라 치아바타 수제샌드위치 NEW", "price": "10,500원", "desc": "매장에서 직접만든 바질페소토. 자연산 모짜렐라 치즈. 토마토.적양파 슬라이스.상쾌한 풍미의 루꼴라.고소하고 담백한 올리브 치아바타. 강추합니다."}, {"name": "크랜베리 닭가슴살 치아바타 수제샌드위치 NEW", "price": "9,900원", "desc": ""}]}]}, {"id": "salad", "label": "샐러드·세트", "groups": [{"name": "샐러드", "items": [{"name": "퓨어 닭가슴살 참깨 샐러드(40온즈 대용량) New", "price": "11,000원", "desc": "한번도 안 드신분은 계셔도 한번만 드신분은 안계실정도로 인기만점 샐러드.신선한 재료와 특제 참깨드레싱과의 환상조합으로 그 맛을 잊을수 없는 프리미엄 건강식입니다. 담백한 닭가슴살의 부드러움에 아삭한 채소의 식감.참깨가 풍부하게 감도는 드레싱까지~ 매일 먹고싶은 퓨어한 한접시. 건강함은 더하고. 복잡함은 덜어낸 당신의 데일리 루틴. 늘봄카페 수제 감성 그대로 몸이 먼저 느끼는 순수한 맛. 가볍게 먹고 깊게 만족하세요."}, {"name": "퓨어 닭가슴살 참깨 샐러드 (750ml) New", "price": "7,000원", "desc": "한번도 안 드신분은 계셔도 한번만 드신분은 안계실정도로 인기만점 샐러드.신선한 재료와 특제 참깨드레싱과의 환상조합으로 그 맛을 잊을수가 없어요. 늘봄카페는 계절이 머무는 따뜻한 공간입니다.우리는 매일의 식사가 건강과 감성으로 연결되기를 바랍니다. '퓨어 닭가슴살 참깨 샐러드'는 건강한 단백질,신선한 채소, 그리고 고소한 참깨의 풍미를 부드럽게 엮어낸 우리의 시그니처 메뉴입니다. 바쁜 하루 속,소중한 내 몸을 위한 가장 순수한 선택을 선물하세요. 늘봄카페의 수제 감성 그대로 담았습니다."}, {"name": "퓨어 닭가슴살 참깨 샐러드(750ml) New", "price": "7,000원", "desc": "늘봄카페는 계절이 머무는 따뜻한 공간입니다. 우리는 매일의 식사가 건강과 감성으로 연결되기를 바랍니다.'퓨어 닭가슴살 참깨 샐러드'는 건강한 단백질,신선한 채소,그리고 고소한 참깨의 풍미를 부드럽게 엮어낸 우리의 시그니처 메뉴입니다. 바쁜 하루 속,소중한 내 몸을 위한 가장 순수한 선택을 선물하세요. 늘봄카페 수제 감성을 그대로 담았습니다."}]}, {"name": "1인메뉴 가성비 세트(혼자서도 괜찮아요)", "items": [{"name": "늘봄 칠리 수제핫도그 New (주문즉시조리)", "price": "6,500원", "desc": "\"핫도그의 새로운 기준\" \"늘봄 칠리 수제 핫도그\" 소고기.돼지고기.양파.베이크드빈스.식감좋은 그릴 후랑크소시지와 정성들여 직접만든 특제소스를 핫도그번에 담아 그맛이 깊고 풍미가 일품인 수제핫도그.간식이나 간단한 식사대용으로 추천합니다.가성비 짱."}, {"name": "늘봄 칠리 수제핫도그 세트 New(주문즉시조리)", "price": "8,500원", "desc": "\"핫도그의 새로운 기준\" \"늘봄 칠리 수제 핫도그\" 소고기.돼지고기.양파.베이크드빈스.칠리시즈닝.식감좋은 후랑크소시지 등으로 매장에서 정성들여 직접만든 특제소스를 핫도그번에 담아 치즈가루로 마무리한 건강하고 맛있는 수제핫도그.가성비짱."}, {"name": "수제 꾼 카야에그 샌드위치 세트", "price": "9,900원", "desc": "늘봄타입 아메리카노 또는 복숭아 아이스티 중 택일.매일아침 매장에서 신선한 재료로 정성들여 직접만든 수제샌드위치와 프리미엄 커피의 환상조합.라떼도 옵션선택가능"}, {"name": "수제 꾼 포테이토 에그 샌드위치 세트", "price": "9,200원", "desc": "늘봄타입 아메리카노 또는 복숭아 아이스티 중 택일.매일아침 매장에서 신선한 재료로 정성들여 직접만든 수제샌드위치와 프리미엄 커피의 환상조합.라떼도 옵션선택가능"}]}]}, {"id": "special", "label": "주스·프로틴·신메뉴", "groups": [{"name": "100% 리얼 토마토 주스", "items": [{"name": "100% 리얼 찐 토마토 주스 Regular", "price": "5,500원", "desc": "자연의 신선함을 그대로 담은 프리미엄 대추방울토마토를 직접갈아 만든 \"100% 리얼 찐 토마토 주스\" 무색소.무방부제.무첨가 건강하게 만들었습니다."}, {"name": "100% 리얼 찐 토마토 주스 350ml 캔실링", "price": "6,000원", "desc": "자연의 신선함을 그대로 담은 프리미엄 대추방울토마토를 직접갈아 더 맛있는 \"100% 리얼 찐 토마토 주스\" 무색소.무방부제.무첨가 건강하게 만들었습니다."}, {"name": "100% 리얼 찐 토마토 주스 500ml 곰돌이캔", "price": "7,500원", "desc": "귀여운 곰돌이캔 토마토 주스"}, {"name": "100% 리얼 찐 토마토 주스 500ml 캔실링", "price": "7,500원", "desc": "자연의 신선함을 그대로 담은 프리미엄 대추방울토마토를 직접갈아 더 맛있는 \"100% 리얼 찐 토마토 주스\" 무색소.무방부제.무첨가 건강하게 만들었습니다."}]}, {"name": "저당 헬시 프로틴 컬렉션[단백질 30g이상] New", "items": [{"name": "저당 바나나 프로틴 쉐이크 Regular ICE", "price": "6,000원", "desc": "헬시 플래너를 위한 저당,고단백(30g이상) 데일리 프로틴 건강부스터 음료. 덜어냄으로서 완성된 가장 완벽한 밸런스. 혈당관리에 좋은 덜익은 바나나 .신타6 단백질30g이상, 장트러블 없는 오트밀. 하루의 시작을 건강하게 설계.강추합니다."}, {"name": "저당 단호박 프로틴 쉐이크 Regular ICE", "price": "6,000원", "desc": "헬시 플래너를 위한 저당,고단백(30g 이상) 데일리 프로틴 건강부스터 음료. 덜어냄으로서 완성된 가장 완벽한 밸런스.인위적인 단맛은 비우고 자연의 에너지와 깊은 풍미만 오롯이 담았습니다.매일 아침 준비하는 신선하고 건강한 늘봄 수제샌드위치에 곁들인 당신의 첫번째 데일리 웰니스. 제주산 포슬포슬 밤맛나는 프리미엄 단호박.신타6 단백질 30g이상.장트러벌 없는 오트밀.건강하고 활기찬 하루설계.바로 시작하십시오."}, {"name": "저당 자연주의 곡물 프로틴(30g이상)쉐이크 Regular ICE", "price": "6,000원", "desc": "인위적인 단맛은 비우고 자연의 에너지와 깊은 풍미만 오롯이 담았습니다.매일아침 준비하는 신선하고 건강한 늘봄 수제샌드위치에 곁들인 당신의 데일리 웰니스.33곡 국내산 건강종합곡물.무가당 단백질 30g이상.장트러블없는 오트밀.바쁜 하루의 시작 .자연주의 곡물 프로틴 쉐이크로 준비하세요. 강추합니다."}, {"name": "저당 우베 프로틴 라떼 Regular ICE", "price": "6,500원", "desc": "헬시 플래너를 위한 저당.고단백(30g이상)데일리 프로틴 건강부스터 음료. 슈퍼푸드 우베와 신타6 프리미엄 고단백질이 만남.그리고 비건오트밀. 자연의 에너지와 풍미만 오롯이 담았습니다.특별한 하루를 경험하실려면 퍼플우베 프로틴으로 시작하세요. 강추합니다."}, {"name": "저당 유기농 제주말차 프로틴 라떼 Regular ICE", "price": "6,500원", "desc": "헬시 플래너를 위한 저당.고단백(30g이상)프로틴 건강 부스터 음료.유기농제주말차 G45.신타6 단백질 30g이상.장트러블없는 오트밀. 좋은 하루의 시작은 유기농 제주말차 프로틴으로 픽해보시죠.강추합니다."}, {"name": "저당 프로틴 카페모카 Regular ICE", "price": "6,000원", "desc": "헬시 플래너를 위한 저당.고단백(30g이상)데일리 프로틴 건강 부스터 음료.초코맛 저당 프리미엄 단백질 30g이상.진하고 쫀쫀한 에스프레소 2샷.장트러블없는 오트밀.카카오닙스토핑. 기분좋은날 드십시오.더욱더 배가됩니다. 최고의 맛.강추합니다."}, {"name": "저당 바닐라 프로틴 라떼 Regular ICE", "price": "6,000원", "desc": "헬시 플래너를 위한 저당.고단백(30g이상)데일리 프로틴 건강 부스터 음료. 제로슈가 프리미엄 바니라시럽 .신타6 단백질 30g이상. 장트러블없는 오트밀.진하고 쫀쫀한 에스프레소 2샷.한국인들이 가장 사랑하는 바닐라맛 프로틴부스터 음료. 강추합니다."}]}, {"name": "스타벅스 상생음료 26-27 샤인머스켓", "items": [{"name": "상주 샤인머스켓 에이드", "price": "4,500원", "desc": "스타벅스.동반성장위원회.전국카페연합회에서 선정한 전국121개 매장에서만 만나보실수 있는 한정판 음료입니다.26-27 상주 샤인머스켓을 베이스로한 음료입니다."}, {"name": "상주 샤인머스켓 차(Tea)", "price": "4,500원", "desc": "스타벅스.동반성장위원회.전국카페연합회에서 선정한 전국121개 매장에서만 만나보실수 있는 한정판 음료입니다.26-27 상주 샤인머스켓을 베이스로한 음료입니다."}, {"name": "상주 샤인머스켓 에이드 350ml 캔 ICE", "price": "5,500원", "desc": ""}, {"name": "상주 샤인머스켓 차 (TEA) 350ml 캔", "price": "5,500원", "desc": ""}, {"name": "상주 샤인머스켓 에이드 곰돌이 캔 500ml", "price": "6,500원", "desc": ""}]}, {"name": "늘봄 베어 드링크 컬렉션 NEW", "items": [{"name": "곰돌이 캔 늘봄타입 아메리카노 500ml ICE", "price": "4,500원", "desc": ""}, {"name": "곰돌이 캔 카페라떼 500ml ICE", "price": "5,800원", "desc": ""}, {"name": "곰돌이 캔 바닐라 라떼 500ml ICE", "price": "6,000원", "desc": ""}, {"name": "곰돌이 캔 우베라떼 500ml ICE", "price": "6,500원", "desc": ""}, {"name": "곰돌이 캔 문경오미자 에이드 500ml ICE", "price": "6,500원", "desc": ""}, {"name": "곰돌이 캔 샤인머스켓 에이드 500ml ICE", "price": "6,500원", "desc": ""}, {"name": "곰돌이 캔 리얼 공주밤 라떼 500ml ICE", "price": "6,000원", "desc": ""}, {"name": "곰돌이 캔 제주유기농 말차라떼 500ml ICE", "price": "6,500원", "desc": ""}, {"name": "곰돌이 캔 딸기라떼 500ml ICE", "price": "6,300원", "desc": "수제 딸기청"}, {"name": "곰돌이 캔 딸기에이드 500ml ICE", "price": "6,200원", "desc": "수제 딸기청"}, {"name": "곰돌이 캔 레몬에이드 500ml ICE", "price": "6,200원", "desc": "수제 레몬청"}, {"name": "곰돌이 캔 자몽에이드 500ml ICE", "price": "6,200원", "desc": "수제 자몽청"}, {"name": "곰돌이 캔 오자에이드 500ml ICE", "price": "6,500원", "desc": "수제 자몽청 +오렌지주스"}, {"name": "곰돌이 캔 딸기 요거트스무디 500ml ICE", "price": "6,500원", "desc": "수제 딸기청"}, {"name": "곰돌이 캔 리얼 찐 대추방울 토마토 주스 500ml ICE", "price": "7,500원", "desc": ""}]}, {"name": "계절음료(문경 애플 오미자 컬렉션) New", "items": [{"name": "문경 애플 오미자 에이드 Regular", "price": "4,900원", "desc": "전국카페사장협동조합에서 심혈을 기울여 2026 봄.여름을 겨냥해 야심차게 첫출시한 [문경 애플 오미자 컬렉션] 취향에 맞게 에이드.승수디.차(TEA)로 즐기실 수 있습니다."}, {"name": "문경 애플 오미자 스무디 Regular", "price": "4,900원", "desc": "전국카페사장협동조합에서 심혈을 기울여 2026 봄.가을을 겨냥해 야심차게 첫출시한 [문경 애플 오미자 컬렉션] 취향에 맞게 에이드.스무디.차(TEA)로 즐기실 수 있습니다."}, {"name": "문경 애플 오미자 차(TEA) ICE", "price": "4,900원", "desc": "전국카페사장협동조합에서 심혈을 기울여 2026 봄.가을을 겨냥해 야심차게 첫출시한 [문경 애플 오미자 컬렉션] 취향에 맞게 에이드.스무디.차(TEA)로 즐기실 수 있습니다."}]}, {"name": "우베 라떼 New", "items": [{"name": "우베라떼 500ml 캔실링 ICE", "price": "6,500원", "desc": "지금 핫한 우베로 제조한 수퍼푸드음료 시리즈.카페인없는 고소하고 건강한 맛.인스타 감성폭발."}, {"name": "우베 블루베리 말차라떼 Regular ICE", "price": "6,500원", "desc": "지금 핫한 우베와 유기농말차.건강한 수퍼푸드들의 환상조합.인스타감성 폭발."}, {"name": "우베 바닐라 라떼 Regular", "price": "5,500원", "desc": "지금 핫한 우베와 바닐라 라떼 환상조합. 맛있는 순간을 선사합니다."}, {"name": "우베 카페라떼 Regular ICE", "price": "5,000원", "desc": ""}, {"name": "진짜 뱅쇼 Regular HOT", "price": "5,800원", "desc": "진짜 와인으로 오랜시간 과 정성으로 제대로 만든 진짜뱅쇼.비정제원당과 생과일.정향.팔각.시나몬 등 통향신료 등으로 진짜뱅쇼를 출시.강추"}]}]}, {"id": "coffee", "label": "커피·라떼·논커피", "groups": [{"name": "커피", "items": [{"name": "아메리카노 늘봄타입", "price": "2,800원", "desc": "인도네시아+에티오피아+브라질 블렌딩한 타입으로 견과류의 고소함 부드러운 스모키함 붉은 현미,누룽지,숭늉맛"}, {"name": "아메리카노 스페셜다크", "price": "3,500원", "desc": "인도네시아+과테말라+케냐AA+ 에티오피아 블렌딩한 타입 깔끔한 뒷맛 묵직한 바디감 다크초콜릿의 진한 맛"}, {"name": "헤이즐넛 커피", "price": "4,000원", "desc": ""}, {"name": "디카페인 커피", "price": "4,500원", "desc": "프리미엄 디카페인 커피를 카페인에 민감하신 분들께 추천합니다. 분들께 추천합니다.최신 전용 그라인더"}, {"name": "아메리카노 A타입(예가체프)", "price": "3,500원", "desc": "에티오피아 싱글오리진 독특한 산미 이국적인 과일맛.꽃향기 이국적인 과일맛,꽃향기 깔끔한 풍미와 진한 여운"}]}, {"name": "커피랑 우유랑( 라떼 )", "items": [{"name": "오트밀라떼 Regular 사이즈 (New)", "price": "4,500원", "desc": "베타카루틴.식이섬유.칼슘이 풍부한 어메이징 오트밀라떼.라떼 전용원두와 오트밀의 만남. 취향에 맞게 옵션선택"}, {"name": "카페라떼", "price": "4,300원", "desc": ""}, {"name": "연유 카페라떼 R사이즈(2샷)", "price": "5,000원", "desc": "라떼 전용 프리미엄 원두를 직접블렌딩 로스팅후 최신 전용 그라인더로 분쇄후 추출해서 서울우유 연유로 제조한 프리미엄 음료입니다."}, {"name": "바닐라 라떼", "price": "4,700원", "desc": ""}, {"name": "카라멜 마끼아또", "price": "4,700원", "desc": ""}, {"name": "공주 밤라떼", "price": "4,700원", "desc": "고소하고 달콤한 풍미를 자랑하는 우리농산물 공주밤을 베이스로 프리미엄 에스프레소 (2샷)로 만든 가을.겨울 추천 라떼 음료."}, {"name": "코코넛 라떼", "price": "4,700원", "desc": ""}, {"name": "헤이즐넛 라떼", "price": "5,000원", "desc": ""}, {"name": "디카페인 라떼", "price": "5,000원", "desc": "카페인에 민감하신 분들께 추천합니다.최신 전용 그라인더에서 분쇄후 추출한 프리미엄 라떼입니다."}, {"name": "콜드브루 라떼 (더치라떼 )ICE", "price": "5,000원", "desc": ""}, {"name": "카페모카", "price": "4,700원", "desc": ""}]}, {"name": "커피 안 들어갔어요(논 커피)", "items": [{"name": "리얼 찐 공주밤 라떼", "price": "4,500원", "desc": "고소하고 달콤한 풍미를 자랑하는 우리농산물 공주밤으로 만든 리얼 찐 공주밤라떼 . 강추합니다."}, {"name": "유기농 100% 퓨어 제주말차 라떼 Regular", "price": "5,000원", "desc": "유기농으로 재배한 순수 100% 제주말차 가루로 조리해 말차본연의 맛을 즐기실 수 있습니다."}, {"name": "프리미엄 아쌈 밀크티", "price": "5,000원", "desc": ""}, {"name": "디카페인 루이보스 바닐라 밀크티 Regular", "price": "6,000원", "desc": "프리미엄 디카페인 루이보스 바닐라 밀크티 강추합니다."}, {"name": "디카페인 아몬드 헤이즐넛 밀크티 Regular", "price": "6,000원", "desc": "프리미엄 디카페인 아몬드 헤이즐넛 밀크티.강추합니다"}, {"name": "고구마 라떼", "price": "4,500원", "desc": ""}, {"name": "아이스 초코 ICE", "price": "4,500원", "desc": ""}, {"name": "딸기라떼(수제 딸기청) R사이즈", "price": "4,900원", "desc": "수제 딸기청 사용."}, {"name": "딸기라떼 곰돌이 캔 500ml", "price": "6,200원", "desc": ""}]}, {"name": "건강라떼", "items": [{"name": "미숫가루(ICE)", "price": "4,000원", "desc": "미숫가루는 ICE 만 가능합니다. 얼음들어갑니다.얼음싫어하시면 요청사항 기재바랍니다."}, {"name": "미숫가루 350ml (ICE캔)", "price": "5,000원", "desc": "미숫가루는 ICE만 가능합니다. 얼음들어갑니다.얼음싫어하시면 요청사항 기재바랍니다."}, {"name": "생강라떼 355ml 캔실링 HOT", "price": "6,000원", "desc": "26년 햇생강과 비정제원당으로 매장에서 정성들여 직접만든 수제생강청으로 조리합니다.비교할수없는 깊은 풍미를 경험하세요."}, {"name": "생강라떼 355ml 캔실링 HOT", "price": "6,000원", "desc": "26년 햇생강과 비정제원당으로 매장에서 정성들여 직접만든 수제생강청으로 조리합니다.비교할수없는 깊은 풍미를 경험하세요."}, {"name": "미숫가루 350ml캔(ICE)얼음빼고", "price": "6,500원", "desc": ""}, {"name": "미숫가루 R(ICE)얼음빼고", "price": "5,500원", "desc": ""}]}]}, {"id": "can", "label": "캔실링·대용량", "groups": [{"name": "캔실링 음료(국산 캔)", "items": [{"name": "아메리카노 A타입(예가체프)355ml (2샷)", "price": "4,500원", "desc": "에티오피아 싱글오리진으로 독특한 산미, 이국적인 과일맛 ,꽃향기 깔끔한 풍미 355ml 캔실링"}, {"name": "아메리카노 늘봄타입 355ml (2샷)", "price": "4,000원", "desc": "인도네시아+에티오피아+브라질 직접블렌딩,로스팅 견과류의 고소함 부드러운 스모키함 355ml캔실링"}, {"name": "아메리카노 스페셜다크 355ml (2샷)", "price": "4,500원", "desc": "인도네시아+과테말라+케냐 AA+ 에티오피아 원두를 직접블렌딩.로스팅 다크초콜릿의 진한맛 355ml 캔실링"}, {"name": "헤이즐넛 커피 355ml (2샷)", "price": "4,500원", "desc": ""}, {"name": "디카페인 커피 355ml (2샷)", "price": "5,300원", "desc": "프리미엄 디카페인커피를 카페인에 민감하신 분들께 추천합니다 355ml 캔실링"}, {"name": "아메리카노 A타입(예가체프)500ml (2샷)", "price": "5,000원", "desc": "에티오피아 싱글오리진으로 독특한 산미, 이국적인 과일맛,꽃향기 깔끔한 풍미 500ml 캔실링"}, {"name": "아메리카노 늘봄타입 500ml (2샷)", "price": "4,500원", "desc": "인도네시아+에티오피아+브라질 원두를 직접 블렌딩,로스팅 견과류의 고소함.부드러운 스모키함 500ml 캔"}, {"name": "아메리카노 스페셜다크 500ml (2샷)", "price": "5,000원", "desc": "인도네시아+과테말라+케냐 AA+ 에티오피아 원두를 직접블렌딩.로스팅 다크초콜릿의 진한맛 500ml 캔실링"}, {"name": "헤이즐넛 커피 500ml (2샷)", "price": "5,500원", "desc": "500ml캔"}, {"name": "디카페인 커피 500ml (2샷)", "price": "6,300원", "desc": "프리미엄 디카페인 커피를 카페인에 민감하신 분들께 추천합니다. 500ml 캔실링"}, {"name": "바닐라라떼 (ICE)500ml(2샷) 캔", "price": "6,000원", "desc": "500ml캔실링"}, {"name": "카페모카 (ICE)500ml(2샷) 캔", "price": "6,000원", "desc": "500ml캔"}, {"name": "고구마라떼 (ICE)500ml 캔", "price": "6,000원", "desc": "500ml캔실링"}, {"name": "아이스초코 (ICE)500ml 캔", "price": "6,000원", "desc": "500ml캔실링"}, {"name": "코코넛라떼 (ICE)500ml(2샷) 캔", "price": "6,000원", "desc": "500ml캔실링"}, {"name": "아이스쵸코 (ICE)700ml 캔", "price": "7,000원", "desc": "700ml캔"}, {"name": "딸기에이드 (수제딸기청)500ml 캔", "price": "6,200원", "desc": "500ml캔실링"}, {"name": "레몬 에이드 (수제 레몬청)500ml 캔", "price": "6,200원", "desc": "500ml캔실링"}, {"name": "자몽 에이드 (수제자몽청)500ml 캔", "price": "6,200원", "desc": "500ml캔실링"}, {"name": "오자 에이드 (수제자몽청+오렌지주스)500ml 캔", "price": "6,500원", "desc": "500ml캔실링"}, {"name": "딸기 요거트스무디 (수제 딸기청)500ml 캔", "price": "6,500원", "desc": "500ml캔실링"}, {"name": "플레인 요거트스무디 (ICE)500ml 캔", "price": "6,000원", "desc": "500ml캔실링"}, {"name": "바나나 요거트스무디 (ICE)500ml 캔실링 캔", "price": "6,500원", "desc": "500ml캔실링"}, {"name": "카페라떼(ICE)500ml(2샷) 캔", "price": "5,800원", "desc": "500ml캔실링"}, {"name": "헤이즐넛 라떼(ICE)700ml(3샷) 캔", "price": "7,500원", "desc": "700ml캔실링 ICE"}, {"name": "디카페인 라떼(ICE)700ml(3샷)캔", "price": "8,000원", "desc": "700ml 캔실링ICE"}, {"name": "연유카페라떼 500ml(2샷) 캔 ICE", "price": "6,300원", "desc": "500ml 캔실링 ICE"}, {"name": "바닐라 라떼 700ml(3샷)캔 ICE", "price": "7,500원", "desc": "700ml ICE 캔실링"}, {"name": "카페모카 700ml(3샷)캔 ICE", "price": "7,500원", "desc": "700ml ICE 캔실링"}, {"name": "공주 밤라떼 500ml(2샷)", "price": "6,000원", "desc": "고소하고 달콤한 풍미를 자랑하는 우리농산물 공주밤을 베이스로 프리미엄 에스프레소(2샷)로 만든 가을.겨울 추천 라떼 음료."}, {"name": "유기농 100% 순수 제주말차라떼 500ml 캔", "price": "6,500원", "desc": "유기농으로 재배한 100% 순수 제주산말차가루로 조리해서 제주말차 본연의 맛을 즐기실 수 있습니다. 500ml캔실링"}, {"name": "헤이즐넛 라떼 500ml(2샷) 캔", "price": "6,000원", "desc": "500ml 캔실링"}, {"name": "디카페인 라떼 500ml(2샷)캔", "price": "6,800원", "desc": "500ml 캔실링"}, {"name": "콜드브루 (더치커피)500ml 캔 ICE", "price": "6,000원", "desc": "500ml 캔실링"}, {"name": "콜드브루 라떼 (더치라떼)500ml 캔ICE", "price": "6,500원", "desc": ""}, {"name": "카페라떼 1리터 ICE 캔", "price": "8,500원", "desc": ""}, {"name": "오트밀 라떼 1리터 캔 ICE", "price": "8,700원", "desc": ""}, {"name": "연유 카페라떼 1리터 캔 ICE", "price": "8,900원", "desc": ""}, {"name": "바닐라 라떼 1리터 캔 ICE", "price": "8,700원", "desc": ""}, {"name": "카페모카 1리터 캔 ICE", "price": "8,700원", "desc": ""}, {"name": "카라멜마끼아또 1리터 캔 ICE", "price": "8,700원", "desc": ""}, {"name": "공주 밤라떼 1리터 캔 ICE", "price": "8,700원", "desc": "고소하고 달콤한 풍미를 자랑하는 우리농산물 공주밤을 베이스로 프리미엄 에스프레소(4샷)로 만든 가을.겨울 추천 라떼 음료."}, {"name": "코코넛라떼 1리터 캔 ICE", "price": "8,700원", "desc": ""}, {"name": "헤이즐넛 라떼 1리터 캔 ICE", "price": "8,700원", "desc": ""}, {"name": "콜드브루 라떼 1리터 캔 ICE", "price": "8,900원", "desc": ""}, {"name": "프리미엄 디카페인 라떼 1리터 캔 ICE", "price": "9,000원", "desc": ""}, {"name": "아이스쵸코 1리터 캔 ICE", "price": "8,700원", "desc": ""}, {"name": "딸기 라떼 1리터 캔 ICE(수제딸기청)", "price": "8,900원", "desc": ""}, {"name": "아쌈 밀크티 1리터 캔 ICE", "price": "8,700원", "desc": ""}, {"name": "디카페인 루이보스 바닐라 밀크티 1리터 캔 ICE", "price": "9,000원", "desc": ""}, {"name": "제주말차 라떼 1리터 캔 ICE", "price": "8,700원", "desc": ""}, {"name": "고구마라떼 1리터 캔 ICE", "price": "8,700원", "desc": ""}, {"name": "플레인 요거트스무디 1리터 캔", "price": "8,900원", "desc": ""}, {"name": "바나나 요거트스무디 1리터 캔", "price": "9,000원", "desc": ""}, {"name": "딸기 요거트스무디 1리터 캔(수제딸기청)", "price": "9,200원", "desc": ""}, {"name": "미숫가루 스무디 1리터 캔", "price": "9,200원", "desc": ""}, {"name": "딸기 에이드 1리터 캔 ICE(수제딸기청)", "price": "8,900원", "desc": ""}, {"name": "레몬에이드 1리터 캔 ICE(수제레몬청)", "price": "8,900원", "desc": ""}, {"name": "자몽에이드 1리터 캔 ICE(수제자몽청)", "price": "8,900원", "desc": ""}, {"name": "오자에이드 1리터 캔 ICE(수제자몽청 +오렌지주스)", "price": "9,200원", "desc": ""}, {"name": "복숭아 아이스티 1리터 캔 ICE", "price": "7,000원", "desc": ""}, {"name": "아샷추 1리터 캔 ICE(복숭아 아이스티 +샷추가)", "price": "7,500원", "desc": ""}, {"name": "상주 샤인머스켓 에이드 곰돌이 캔 500ml", "price": "6,500원", "desc": ""}, {"name": "딸기라떼 곰돌이 캔 500ml", "price": "6,200원", "desc": ""}, {"name": "딸기 요거트스무디 곰돌이 캔 500ml", "price": "6,500원", "desc": ""}]}, {"name": "아메리카노 벤티", "items": [{"name": "아메리카노 늘봄타입 벤티(3샷)컵", "price": "4,000원", "desc": "인도네시아+에티오피아+브라질 원두를 직접 블렌딩,로스팅 견과류의 고소함을 즐기실수 있습니다."}, {"name": "아메리카노 스페셜다크 벤티컵", "price": "4,500원", "desc": "인도네시아+과테말라+케냐AA+ 에티오피아 원두를 직접블랜딩.로스팅 다크초콜릿의 진한맛 ."}, {"name": "헤이즐넛 커피 벤티(3샷)컵", "price": "5,000원", "desc": ""}, {"name": "아메리카노 A타입(예가체프)벤티(3샷)컵", "price": "4,500원", "desc": "에티오피아 싱글오리진으로 독특한 산미 이국적인 과일맛 꽃향기 깔끔한 풍미와 진한여운을 느끼실 수 있습니다"}, {"name": "늘봄타입 아메리카노 King (Only ICE)", "price": "5,000원", "desc": "약1리터 대용량"}, {"name": "A타입(예가체프) 아메리카노 King (Only ICE)", "price": "5,500원", "desc": "약1리터 대용량"}, {"name": "스페샬다크 아메리카노 King (Only ICE)", "price": "5,500원", "desc": "약1리터 대용량컵"}, {"name": "헤이즐넛 아메리카노 King (Only ICE)", "price": "6,000원", "desc": "약1리터 대용량컵"}, {"name": "디카페인 아메리카노 King (Only ICE)", "price": "6,500원", "desc": "약1리터 대용량컵"}, {"name": "콜드브루 아메리카노 King (Only ICE)", "price": "6,800원", "desc": "약1리터 대용량컵"}, {"name": "디카페인 커피 벤티(3샷)컵", "price": "5,500원", "desc": "카페인에 민감하신 분들께 추천합니다 프리미엄 디카페인 커피로 카라멜의 달콤함,다크스모키, 깔끔한 뒷맛"}]}, {"name": "아메리카노 1리터", "items": [{"name": "아메리카노 A타입(예가체프)1리터(4샷) 캔 ICE", "price": "7,500원", "desc": "에티오피아 싱글오리진으로 독특한 산미.이국적인 과일향,꽃향기 1리터 대용량으로 캔에 실링한제품 (ICE)"}, {"name": "아메리카노 늘봄타입1리터(4샷) 캔 ICE", "price": "7,500원", "desc": "인도네시아+에티오피아+브라질 원두를 직접블렌딩,로스팅 견과류의 고소함 부드러운 스모키함 1리터 캔(ICE)"}, {"name": "아메리카노 스페셜다크 1리터(4샷) 캔", "price": "7,500원", "desc": "인도네시아+과테말라+케냐AA+ 에티오피아 원두를 직접 블렌딩,로스팅 다크초콜릿의 진한맛 1리터 캔(ICE)"}, {"name": "헤이즐넛 커피 1리터(4샷) 캔 ICE", "price": "7,500원", "desc": "1리터 대용량으로 캔에 실링한제품 (ICE)"}, {"name": "디카페인 커피 1리터(4샷) 캔 ICE", "price": "8,300원", "desc": "프리미엄 디카페인 커피를 카페인에 민감분들께 추천합니다 .1리터 캔 ICE"}, {"name": "콜드브루 아메리카노 1리터 캔 ICE", "price": "8,500원", "desc": ""}]}]}, {"id": "ice_tea", "label": "블렌디드·에이드·차", "groups": [{"name": "얼음 갈았어요(블렌디드) ICE", "items": [{"name": "플레인 요거트스무디", "price": "4,500원", "desc": "스무디는 배달과정에서 곱게갈린 얼음이 약간 녹을 수 있습니다.드시기전에 한번 저어서 드시면 좋습니다."}, {"name": "바나나 요거트스무디", "price": "5,000원", "desc": "스무디는 배달과정에서 곱게갈린 얼음이 약간 녹을 수 있습니다. 드시기전에 한번 저어서 드시면 좋습니다."}, {"name": "딸기 요거트스무디(수제 딸기청)", "price": "5,200원", "desc": "스무디는 배달과정에서 곱게갈린 얼음이 약간 녹을 수 있습니다.드시기전에 한번 저어서 드시면 좋습니다."}, {"name": "미숫가루 스무디", "price": "5,500원", "desc": "몸에좋은 10곡재료와 신선한 우유로 만든 고소하고 건강한 미숫가루 스무디.배달과정에서얼음이 약간 녹을수 있음"}, {"name": "딸기 요거트스무디 곰돌이 캔 500ml", "price": "6,500원", "desc": ""}]}, {"name": "에이드 ICE", "items": [{"name": "아이스 티", "price": "3,500원", "desc": ""}, {"name": "오렌지 주스", "price": "3,500원", "desc": ""}, {"name": "딸기 에이드(수제 딸기청)", "price": "4,800원", "desc": "직접 만든 수제 딸기청 으로 제조."}, {"name": "자몽 에이드(수제 자몽청)", "price": "4,800원", "desc": "직접 만든 수제 자몽청 사용"}, {"name": "레몬 에이드(수제 레몬청)", "price": "4,800원", "desc": "직접 만든 수제레몬청 사용"}, {"name": "오자 에이드(수제 자몽청 +오렌지주스)", "price": "5,200원", "desc": "오렌지주스+자몽청(직접 만든 수제 자몽청 사용)"}, {"name": "아샷추(아이스티 +샷추가)", "price": "4,000원", "desc": "아이스티에 샷추가"}]}, {"name": "차", "items": [{"name": "유기농 캐모마일", "price": "4,500원", "desc": "355ml캔"}, {"name": "유기농 페퍼민트", "price": "4,500원", "desc": "355ml 캔실링"}, {"name": "캐모애플 350ml 캔 ICE (묘차)", "price": "6,000원", "desc": "350ml 캔"}, {"name": "파인썸머 350ml 캔 ICE (묘차)", "price": "6,000원", "desc": "350ml캔실링"}, {"name": "자몽오렌지차 355ml 캔실링", "price": "5,000원", "desc": "자몽 특유의 향미와 오렌지의 상큼하고 달콤한 풍미. 수제 자몽건조칩을 담아 더욱더 맛있는 겨울시즌 강추음료."}, {"name": "유기농 녹차", "price": "4,500원", "desc": "유기농 355ml 캔실링"}, {"name": "생강차 355ml 캔 HOT", "price": "5,000원", "desc": "26년 햇생강과 비정제원당으로 매장에서 정성들여 직접만든 수제생강청으로 조리합니다.비교할수없는 깊은 풍미를 경험하세요."}, {"name": "진짜 뱅쇼 Regular HOT", "price": "5,800원", "desc": "진짜 와인으로 오랜시간 과 정성으로 제대로 만든 진짜뱅쇼.비정제원당과 생과일.정향.팔각.시나몬 등 통향신료 등으로 진짜뱅쇼를 출시.강추"}]}]}, {"id": "dessert", "label": "디저트·원두", "groups": [{"name": "디저트", "items": [{"name": "펩시제로 캔 355ml", "price": "2,500원", "desc": ""}, {"name": "나랑드사이다 제로 캔 245ml", "price": "1,800원", "desc": ""}, {"name": "여수 야미 프리미엄 수제건빵 포켓용40g", "price": "2,200원", "desc": "엄선한 국내산 보리.수제시럽으로 건강하게 만들었습니다.여수 야미마을에서 제조한 프리미엄 수제비건간식.전국카페사장협동조합이 공구하여 판매하고 있습니다. 우유.커피.그릭요거트.비어랑도 환상궁합."}, {"name": "여수 야미 프리미엄 수제건빵 원통형 150g", "price": "7,500원", "desc": "엄선한 국내산 보리.수제시럽으로 건강하게 만들었습니다.여수 야미마을에서 제조한 프리미엄 수제비건 간식.전국카페사장협동조합이 공구하여 판매하고 있습니다.우유.커피.그릭요거트.비어랑도 환상궁합."}]}, {"name": "여수야미 견과바 5종 NEW", "items": [{"name": "여수야미 견과바 크랜베리 바 NEW", "price": "2,200원", "desc": "눈으로 먼저 느껴지는 고소함.견과와10가지 곡물이 한입가득.원재료의 식감과 풍미를 그대로즐기는 바삭한 견과바. 하루 1개 바삭한 에너지 밸런스. 영양과 맛을 담은 건강 간식."}]}, {"name": "블렌딩 원두(홀빈)", "items": [{"name": "A타입(예가체프)200g", "price": "15,000원", "desc": ""}, {"name": "늘봄타입 200g", "price": "15,000원", "desc": ""}, {"name": "스페셜다크 200g", "price": "17,000원", "desc": ""}, {"name": "프리미엄 디카페인 커피 원두 200g", "price": "19,000원", "desc": "프리미엄 원두를 블렌딩한 디카페인 커피 원두 1kg .에티오피아 +온두라스 +콜롬비아 원두 블렌딩 ."}, {"name": "프리미엄 디카페인 500g", "price": "36,000원", "desc": ""}, {"name": "프리미엄 디카페인 1kg", "price": "65,000원", "desc": ""}, {"name": "늘봄타입 원두 1kg", "price": "52,000원", "desc": ""}, {"name": "A타입(예가체프) 원두 1kg", "price": "52,000원", "desc": ""}, {"name": "스페샬다크 원두 1kg", "price": "60,000원", "desc": ""}]}]}];
+  const chipsEl = document.getElementById('cat-chips');
+  const sectionsEl = document.getElementById('menu-sections');
+  const featureEl = document.getElementById('feature-slot');
+  const searchEl = document.getElementById('menu-search');
+
+  let activeTab = 'all';
+  let query = '';
+
+  const tabDefs = [{ id: 'all', label: '전체' }].concat(DATA.map(d => ({ id: d.id, label: d.label })));
+  tabDefs.forEach(t => {
+    const btn = document.createElement('button');
+    btn.className = 'chip';
+    btn.type = 'button';
+    btn.setAttribute('role', 'tab');
+    btn.setAttribute('aria-selected', t.id === 'all' ? 'true' : 'false');
+    btn.textContent = t.label;
+    btn.addEventListener('click', () => {
+      activeTab = t.id;
+      document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-selected', c === btn ? 'true' : 'false'));
+      render();
+    });
+    chipsEl.appendChild(btn);
+  });
+
+  function esc(s){
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  function renderFeature(){
+    const show = (activeTab === 'all' || activeTab === 'group') && (!query || '늘봄샌드 과일도시락 듀오 단체주문 크랜베리 카야에그 치킨텐더'.includes(query.replace(/\s+/g,'')) || '늘봄샌드&과일도시락 듀오'.includes(query));
+    if (!show) { featureEl.innerHTML = ''; return; }
+    featureEl.innerHTML = `
+      <div class="feature-card">
+        <img src="duo-fruit-box.jpg" alt="늘봄샌드&과일도시락 듀오 단체주문 전용">
+        <div class="feature-body">
+          <span class="feature-pill">단체주문 전용 · 사전예약</span>
+          <div class="feature-head">
+            <h3 class="feature-title">늘봄샌드&amp;과일도시락 듀오</h3>
+            <div class="feature-price">11,000원</div>
+          </div>
+          <p class="feature-desc">사전예약 전용 단체 도시락입니다. <strong>샌드위치는 크랜베리·카야에그·치킨텐더 등으로 변경 가능</strong>하며, <strong>과일 종류는 계절에 따라 유동적</strong>입니다.</p>
+          <a class="feature-cta" href="tel:010-9013-1574">단체 예약 문의 010-9013-1574</a>
+        </div>
+      </div>`;
+  }
+
+  function render(){
+    renderFeature();
+    sectionsEl.innerHTML = '';
+    const q = query.trim().toLowerCase();
+    const tabsToShow = activeTab === 'all' ? DATA : DATA.filter(d => d.id === activeTab);
+    let shownAny = false;
+
+    tabsToShow.forEach(t => {
+      t.groups.forEach(g => {
+        const filtered = !q ? g.items : g.items.filter(it =>
+          it.name.toLowerCase().includes(q) || (it.desc && it.desc.toLowerCase().includes(q)) || g.name.toLowerCase().includes(q)
+        );
+        if (!filtered.length) return;
+        shownAny = true;
+
+        const h = document.createElement('h2');
+        h.className = 'section-title';
+        h.innerHTML = `<span>${esc(g.name)}</span><span class="section-count">${filtered.length}종</span>`;
+        sectionsEl.appendChild(h);
+
+        const grid = document.createElement('div');
+        grid.className = 'menu-grid';
+        filtered.forEach(it => {
+          const el = document.createElement('div');
+          el.className = 'menu-item';
+          el.innerHTML = `
+            <div style="min-width:0;">
+              <p class="menu-name">${esc(it.name)}</p>
+              ${it.desc ? `<p class="menu-desc">${esc(it.desc)}</p>` : ''}
+            </div>
+            <div class="menu-price">${esc(it.price)}</div>`;
+          grid.appendChild(el);
+        });
+        sectionsEl.appendChild(grid);
+      });
+    });
+
+    if (!shownAny && !featureEl.innerHTML) {
+      sectionsEl.innerHTML = '<div class="empty-msg">검색 결과가 없어요. 다른 메뉴 이름으로 찾아보세요!</div>';
+    }
+  }
+
+  searchEl.addEventListener('input', () => {
+    query = searchEl.value;
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

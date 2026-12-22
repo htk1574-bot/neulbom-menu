@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://htk1574-bot.github.io/neulbom-menu/sitemap.xml
